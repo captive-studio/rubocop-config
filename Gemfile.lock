@@ -99,9 +99,10 @@ GEM
     rubocop-factory_bot (2.28.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.72, >= 1.72.1)
-    rubocop-magic_numbers (0.6.0)
+    rubocop-magic_numbers (0.8.0)
+      lint_roller (~> 1.1)
       parser
-      rubocop
+      rubocop (>= 1.72.1)
     rubocop-performance (1.27.0)
       lint_roller (~> 1.1)
       rubocop (>= 1.89.0, < 2.0)
