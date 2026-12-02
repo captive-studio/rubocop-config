@@ -15,6 +15,7 @@ require:
   - ../lib/rubocop/cop/captive/rails/no_has_many_attached.rb
   - ../lib/rubocop/cop/captive/string_where_in_scope.rb
   - ../lib/rubocop/cop/captive/no_app_env.rb
+  - ../lib/rubocop/cop/captive/stdlib_gem_declared.rb
 
 # ActiveAdmin
 Captive/ActiveAdmin/ActiveAdminAddonsPresence:
@@ -113,3 +114,7 @@ Captive/StringWhereInScope:
 
 Captive/NoAppEnv:
   Description: "Do not use `APP_ENV` environment variable as it conflicts with standard Rails/Rack environment variable `RAILS_ENV`."
+
+Captive/StdlibGemDeclared:
+  Description: "Les gems sorties de la stdlib (ostruct, csv, bigdecimal…) utilisées dans le code doivent être déclarées dans le Gemfile."
+  Enabled: true
