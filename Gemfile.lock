@@ -5,7 +5,7 @@ PATH
       rubocop (~> 1.77)
       rubocop-capybara (~> 2.22)
       rubocop-factory_bot (~> 2.27)
-      rubocop-magic_numbers (~> 0.5)
+      rubocop-magic_numbers (= 0.8.0)
       rubocop-performance (~> 1.25)
       rubocop-rails (~> 2.32)
       rubocop-rails-omakase (~> 1.1)

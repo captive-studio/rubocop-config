@@ -30,7 +30,8 @@ Gem::Specification.new do |gem|
   gem.add_dependency("rubocop-rspec", "~> 3.6")
   gem.add_dependency("rubocop-capybara", "~> 2.22")
   gem.add_dependency("rubocop-factory_bot", "~> 2.27")
-  gem.add_dependency("rubocop-magic_numbers", "~> 0.5")
+  # Version exacte : les mineures 0.x élargissent les cops et cassent la CI des projets
+  gem.add_dependency("rubocop-magic_numbers", "0.8.0")
   gem.add_dependency("rubocop-rails-omakase", "~> 1.1")
   gem.add_development_dependency("rspec", "~> 3.12")
 end

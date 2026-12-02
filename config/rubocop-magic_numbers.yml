@@ -1,4 +1,4 @@
-require:
+plugins:
   - rubocop-magic_numbers
 
 MagicNumbers/NoArgument:
@@ -15,7 +15,7 @@ MagicNumbers/NoArgument:
     - '**/*_spec.rb'
     - '**/*_test.rb'
     - '**/config/**/*'
-    - db/migrate/*.rb
+    - db/migrate/**/*.rb
 
 # Cette règle empeche de pouvoir faire des variables d'instances qui servent de compteur
 MagicNumbers/NoAssignment:
